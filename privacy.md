@@ -21,6 +21,8 @@ Adults can choose to allow banner ads for that session. If you do, Unity LevelPl
 - IP address, approximate location, device and service identifiers, device model, language, screen size and network type
 - App interactions, ad views, clicks and other usage or attribution information
 - Crash reports, performance measurements and diagnostic information
+- Purchase or conversion information where available to the advertising providers. The editor does not ask for your payment details.
+- Information you choose to send when reporting an ad to the provider, including your description of the issue
 
 Advertising partners may associate some of this data with a device or user. The app requests limited ads by default when advertising is enabled. It requests personalised ads only if you select that option and allow tracking in iOS. With tracking permission, advertising partners may link activity across other companies’ apps and websites to personalise or measure ads.
 
