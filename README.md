@@ -7,7 +7,7 @@ Email: a.srijanbiswas.b@gmail.com
 2Colors Studio transforms photos and videos with dual-color effects.
 
 ## Privacy
-All processing happens locally on your device. We don't collect any personal data.
+Photos and videos are processed on your device. Version 1.0 has no advertising SDKs. The planned 1.1 update adds optional ads for adults. Read the [privacy policy](https://iamsrijan.github.io/2ColorsStudio/privacy) for details about ad providers and your choices.
 
 ## FAQ
 **Q: How do I use the app?**
