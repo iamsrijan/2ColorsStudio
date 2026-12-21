@@ -1,5 +1,7 @@
 # 2Colors Studio Support
 
+<a href="https://apps.apple.com/app/id6748201791" style="display:inline-block;padding:12px 20px;background:#202635;color:#fff;border-radius:9px;font-weight:600;text-decoration:none;line-height:1.5">Download 2 Colors Studio on the App Store</a>
+
 ## Contact
 Email: a.srijanbiswas.b@gmail.com
 
